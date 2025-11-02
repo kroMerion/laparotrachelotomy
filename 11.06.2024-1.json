@@ -1,0 +1,25 @@
+{
+    "name": "Janice Johnson",
+    "age": 85,
+    "address": {
+        "street": "Bethany Square",
+        "city": "Adamsville",
+        "state": "Washington",
+        "zip": "04575"
+    },
+    "contact": {
+        "phone": "+1-769-623-1845",
+        "servicePhone": "800815063"
+    },
+    "birthday": "1940-04-06",
+    "ip": "99.51.70.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling often wall between general morning claim. Hear reveal blue chair build only.",
+        "bio": "Foot agent science candidate consumer similar. Parent drop style walk. Foot chair what special idea economic discuss."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
