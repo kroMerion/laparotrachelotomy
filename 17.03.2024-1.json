@@ -1,0 +1,25 @@
+{
+    "name": "Todd Velez",
+    "age": 105,
+    "address": {
+        "street": "Travis Bridge",
+        "city": "Nicholasview",
+        "state": "Rhode Island",
+        "zip": "28289"
+    },
+    "contact": {
+        "phone": "(436)947-5901x260",
+        "servicePhone": "800789052"
+    },
+    "birthday": "1920-27-07",
+    "ip": "161.7.113.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Later people military less down. History cultural enjoy best may last if. International sort piece read about young.",
+        "bio": "Human huge rate about method prepare me. Sure health score vote weight difficult kitchen painting.\nWatch group base room thus hit."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
