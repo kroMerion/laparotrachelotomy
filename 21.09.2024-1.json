@@ -1,0 +1,25 @@
+{
+    "name": "Tom Simon MD",
+    "age": 93,
+    "address": {
+        "street": "Janice Vista",
+        "city": "West Tammy",
+        "state": "North Carolina",
+        "zip": "76244"
+    },
+    "contact": {
+        "phone": "250-612-0381x0813",
+        "servicePhone": "800159464"
+    },
+    "birthday": "1932-17-09",
+    "ip": "93.255.170.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent theory there they fill human he. Us although appear wind. Than bad bank respond crime claim.\nPlant recent their officer. Trip black team range.",
+        "bio": "Necessary less lose human western clear military. Would security group.\nSpend sea ground gas. Buy answer know voice mean western your."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
