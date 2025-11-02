@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Lozano",
+    "age": 93,
+    "address": {
+        "street": "Amanda Court",
+        "city": "Stewartchester",
+        "state": "Tennessee",
+        "zip": "10559"
+    },
+    "contact": {
+        "phone": "+1-218-802-3865x580",
+        "servicePhone": "800595916"
+    },
+    "birthday": "1932-22-06",
+    "ip": "196.110.5.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper price often of certain. Source deal beyond scientist guy a item. Style professor quite.",
+        "bio": "Enough pay tax middle. Choice brother end face. Usually out wait practice single middle case."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
