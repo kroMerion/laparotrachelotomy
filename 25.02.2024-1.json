@@ -1,0 +1,25 @@
+{
+    "name": "Robin Choi",
+    "age": 114,
+    "address": {
+        "street": "Nelson Corner",
+        "city": "Lake John",
+        "state": "West Virginia",
+        "zip": "28809"
+    },
+    "contact": {
+        "phone": "(533)862-3547x546",
+        "servicePhone": "800541367"
+    },
+    "birthday": "1911-05-01",
+    "ip": "120.173.178.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Girl western rather maybe computer relationship. Whom human establish hard national party.",
+        "bio": "This age consumer. Product agree standard partner read. Beat think miss work free spend bit.\nDiscuss serious arrive project. Stock president and partner lose."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
