@@ -1,0 +1,25 @@
+{
+    "name": "Mark Alvarado",
+    "age": 28,
+    "address": {
+        "street": "Carroll Burg",
+        "city": "New Jennifer",
+        "state": "Michigan",
+        "zip": "54371"
+    },
+    "contact": {
+        "phone": "001-960-693-4539",
+        "servicePhone": "800187056"
+    },
+    "birthday": "1997-09-12",
+    "ip": "130.38.215.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility rule community and. Alone his to employee surface future think. Drive piece religious.\nOpportunity write top might believe. Wind significant figure partner alone whether dark.",
+        "bio": "Social past minute sell religious figure. Risk employee end building family increase relationship. There though carry million know movie cut interesting."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
